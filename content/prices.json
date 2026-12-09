@@ -1,0 +1,55 @@
+{
+  "currency_en": "EGP",
+  "currency_ar": "جنيه",
+  "offer": {
+    "active": false,
+    "percent": 20,
+    "title_en": "Opening offer",
+    "title_ar": "عرض الافتتاح",
+    "ends_on": "2027-01-31"
+  },
+  "services": [
+    {
+      "show": true,
+      "featured": false,
+      "name_en": "Life Coaching Session",
+      "name_ar": "جلسة لايف كوتشينج",
+      "desc_en": "A one-to-one session to understand yourself, rebuild your confidence and take your next decision with clarity.",
+      "desc_ar": "جلسة فردية لتفهم نفسك أكثر، وتستعيد ثقتك بنفسك، وتأخذ قرارك القادم بوضوح.",
+      "features_en": ["60 minutes, online", "Self-awareness & goal setting", "A clear action plan"],
+      "features_ar": ["٦٠ دقيقة أونلاين", "وعي ذاتي وتحديد أهداف", "خطة عمل واضحة"],
+      "price": 1000,
+      "price_note_en": "/ hour",
+      "price_note_ar": "/ ساعة",
+      "booking_slug": "coaching"
+    },
+    {
+      "show": true,
+      "featured": true,
+      "name_en": "Family & Marriage Consultation",
+      "name_ar": "استشارة علاقات أسرية وزوجية",
+      "desc_en": "For individuals and couples: communication, healthy boundaries, recurring conflicts and unhealthy attachment.",
+      "desc_ar": "للأفراد والأزواج: التواصل، الحدود الصحية، الخلافات المتكررة، والتعلّق غير الصحي.",
+      "features_en": ["60 minutes, online", "Individual or couple", "Practical tools you can use right away"],
+      "features_ar": ["٦٠ دقيقة أونلاين", "فردية أو للزوجين", "أدوات عملية تطبقها فورًا"],
+      "price": 1000,
+      "price_note_en": "/ hour",
+      "price_note_ar": "/ ساعة",
+      "booking_slug": "consultation"
+    },
+    {
+      "show": true,
+      "featured": false,
+      "name_en": "Change Journey — 4 Sessions",
+      "name_ar": "رحلة التغيير — ٤ جلسات",
+      "desc_en": "Four weekly sessions for deep, lasting change — the best value if you are ready to commit.",
+      "desc_ar": "أربع جلسات أسبوعية لتغيير عميق ودائم — أفضل قيمة لمن هو مستعد للالتزام.",
+      "features_en": ["4 × 60-minute sessions", "Personal follow-up between sessions", "Save 10%"],
+      "features_ar": ["٤ جلسات × ٦٠ دقيقة", "متابعة شخصية بين الجلسات", "وفّر ١٠٪"],
+      "price": 3600,
+      "price_note_en": "/ 4 sessions",
+      "price_note_ar": "/ ٤ جلسات",
+      "booking_slug": "change-journey"
+    }
+  ]
+}

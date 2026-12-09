@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>كوتش باكينام عادل — Coach Bakinam Adel</title>
+  <meta name="description" content="ICF-accredited life coach and family & marital relationships consultant. Book an online session with Coach Bakinam Adel — لايف كوتش واستشاري علاقات أسرية وزوجية.">
+  <meta name="theme-color" content="#2e1a3d">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <!-- Social sharing preview (Facebook, WhatsApp, X). After going live, put the full address in og:image,
+       e.g. https://USERNAME.github.io/coach-bakinam/assets/img/og-image.png -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Coach Bakinam Adel — كوتش باكينام عادل">
+  <meta property="og:description" content="Book an online coaching or family & relationships consultation — Arabic & English.">
+  <meta property="og:image" content="assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="offer-bar" id="offerBar" hidden></div>
+
+<header class="nav" id="top">
+  <div class="container nav__inner">
+    <a href="#top" class="brand">
+      <span class="brand__mark">B</span>
+      <span class="brand__text"><strong data-t="brand"></strong><small data-t="brandTag"></small></span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#about" data-t="nav.about"></a>
+      <a href="#services" data-t="nav.services"></a>
+      <a href="#how" data-t="nav.how"></a>
+      <a href="#testimonials" data-t="nav.reviews"></a>
+      <a href="#faq" data-t="nav.faq"></a>
+      <a href="#contact" data-t="nav.contact"></a>
+    </nav>
+    <div class="nav__actions">
+      <button class="lang" id="langBtn" type="button" data-t="langSwitch"></button>
+      <a href="#services" class="btn btn--sm btn--gold" data-t="nav.book"></a>
+      <button class="burger" id="burger" aria-label="Menu" type="button"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__copy reveal">
+        <p class="eyebrow" data-t="hero.eyebrow"></p>
+        <h1 data-t="hero.title"></h1>
+        <p class="lead" data-t="hero.text"></p>
+        <div class="hero__cta">
+          <a href="#services" class="btn btn--gold" data-t="hero.ctaPrimary"></a>
+          <a href="#" class="btn btn--ghost" id="heroWa" target="_blank" rel="noopener"><span class="ico" data-icon="whatsapp"></span><span data-t="hero.ctaSecondary"></span></a>
+        </div>
+        <ul class="trust" id="trust"></ul>
+      </div>
+      <div class="hero__visual reveal">
+        <div class="portrait" id="portrait">
+          <img id="photo" alt="Coach Bakinam Adel">
+          <div class="portrait__fallback"><span>B</span></div>
+        </div>
+        <div class="badge badge--a"><span class="dot"></span><span data-t="hero.badge"></span></div>
+        <div class="badge badge--b">ICF</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container about">
+      <div class="reveal">
+        <p class="kicker" data-t="about.kicker"></p>
+        <h2 data-t="about.title"></h2>
+        <div id="aboutText"></div>
+      </div>
+      <div class="reveal">
+        <h3 class="pills__title" data-t="about.pointsTitle"></h3>
+        <ul class="pills" id="aboutPoints"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- SESSIONS & PRICES (prices come from content/prices.json — edit in the admin panel) -->
+  <section class="section section--tint" id="services">
+    <div class="container">
+      <div class="head reveal">
+        <p class="kicker" data-t="services.kicker"></p>
+        <h2 data-t="services.title"></h2>
+        <p data-t="services.subtitle"></p>
+      </div>
+      <div class="cards" id="serviceCards"></div>
+      <div class="payment reveal" id="payment"></div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section" id="how">
+    <div class="container">
+      <div class="head reveal">
+        <p class="kicker" data-t="how.kicker"></p>
+        <h2 data-t="how.title"></h2>
+      </div>
+      <ol class="steps" id="steps"></ol>
+    </div>
+  </section>
+
+  <!-- REVIEWS (from content/reviews.json) -->
+  <section class="section section--tint" id="testimonials" hidden>
+    <div class="container">
+      <div class="head reveal">
+        <p class="kicker" data-t="testimonials.kicker"></p>
+        <h2 data-t="testimonials.title"></h2>
+        <p class="small" data-t="testimonials.note"></p>
+      </div>
+      <div class="quotes" id="quotes"></div>
+      <p class="note reveal"><a id="moreReviews" target="_blank" rel="noopener" data-t="testimonials.more"></a></p>
+    </div>
+  </section>
+
+  <!-- CALL-BACK REQUEST (turns visitors into clients) -->
+  <section class="section section--dark" id="callback">
+    <div class="container lead-box reveal">
+      <div>
+        <p class="kicker kicker--gold" data-t="lead.kicker"></p>
+        <h2 data-t="lead.title"></h2>
+        <p data-t="lead.text"></p>
+      </div>
+      <form class="form form--inline" id="leadForm" data-form="lead">
+        <input type="text" name="name" required data-ph="lead.name">
+        <input type="tel" name="whatsapp" required dir="ltr" data-ph="lead.phone">
+        <input type="text" name="message" data-ph="lead.message">
+        <button class="btn btn--gold" type="submit" data-t="lead.button"></button>
+        <p class="form__msg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOLLOW & SHARE -->
+  <section class="section" id="follow">
+    <div class="container follow reveal">
+      <p class="kicker" data-t="follow.kicker"></p>
+      <h2 data-t="follow.title"></h2>
+      <p data-t="follow.text"></p>
+      <div class="socials" id="socials"></div>
+      <div class="share">
+        <span data-t="follow.share"></span>
+        <a id="shareWa" target="_blank" rel="noopener" aria-label="WhatsApp"></a>
+        <a id="shareFb" target="_blank" rel="noopener" aria-label="Facebook"></a>
+        <a id="shareX" target="_blank" rel="noopener" aria-label="X"></a>
+        <button id="copyLink" type="button" data-t="follow.copy"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--tint" id="faq">
+    <div class="container narrow">
+      <div class="head reveal">
+        <p class="kicker" data-t="faq.kicker"></p>
+        <h2 data-t="faq.title"></h2>
+      </div>
+      <div class="faq" id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container contact">
+      <div class="reveal">
+        <p class="kicker" data-t="contact.kicker"></p>
+        <h2 data-t="contact.title"></h2>
+        <p data-t="contact.text"></p>
+        <a class="btn btn--wa" id="waBtn" target="_blank" rel="noopener"><span class="ico" data-icon="whatsapp"></span><span data-t="contact.whatsapp"></span></a>
+        <ul class="contact-list">
+          <li><span class="ico" data-icon="phone"></span><a id="phoneLink" dir="ltr"></a></li>
+          <li><span class="ico" data-icon="mail"></span><a id="mailLink"></a></li>
+          <li><span class="ico" data-icon="pin"></span><span data-t="contact.location"></span></li>
+        </ul>
+      </div>
+      <form class="form card reveal" id="contactForm" data-form="contact">
+        <input type="text" name="name" required data-ph="contact.name">
+        <input type="email" name="email" required data-ph="contact.email">
+        <textarea name="message" rows="5" required data-ph="contact.message"></textarea>
+        <button class="btn btn--gold" type="submit" data-t="contact.button"></button>
+        <p class="form__msg" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <span>© <span id="year"></span> <span data-t="brand"></span>. <span data-t="footer.rights"></span></span>
+    <div class="socials socials--small" id="socialsFooter"></div>
+  </div>
+</footer>
+
+<a class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="WhatsApp"><span class="ico" data-icon="whatsapp"></span></a>
+
+<script src="texts.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
